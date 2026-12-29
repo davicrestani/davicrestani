@@ -4,7 +4,7 @@ Técnico em Informática pelo CEDUP Abílio Paulo. Busco estágio ou primeira va
 
 ## Projeto
 
-**TechShop**, meu TCC feito em dupla: uma loja virtual de peças de computador com carrinho, painel administrativo e um montador de PC que verifica a compatibilidade das peças. Fui responsável pelo back-end e por parte do front-end.
+[**TechShop**](https://github.com/davicrestani/techshop), meu TCC feito em dupla: uma loja virtual de peças de computador com carrinho, painel administrativo e um montador de PC que verifica a compatibilidade das peças. Fui responsável pelo back-end e por parte do front-end.
 
 ## Tecnologias
 
